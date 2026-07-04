@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+
+    <!-- Bootstrap 5.3 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">My Portfolio</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <h1>Hello, I'm Dhanushree</h1>
+                    <h3>Aspiring Software Developer</h3>
+                    <p>
+                        Welcome to my personal portfolio website.
+                        This website showcases my skills, projects,
+                        and contact information.
+                    </p>
+
+                    <a href="#projects" class="btn btn-primary me-2">
+                        View Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline-light">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <img src="https://via.placeholder.com/400"
+                        class="img-fluid rounded-circle mt-4"
+                        alt="Profile">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">My Skills</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-3">
+                    <div class="card skill-card">
+                        <div class="card-body text-center">
+                            <h5>HTML</h5>
+                            <p>Creating web page structure.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card skill-card">
+                        <div class="card-body text-center">
+                            <h5>CSS</h5>
+                            <p>Designing beautiful websites.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card skill-card">
+                        <div class="card-body text-center">
+                            <h5>Bootstrap</h5>
+                            <p>Responsive website design.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card skill-card">
+                        <div class="card-body text-center">
+                            <h5>GitHub</h5>
+                            <p>Version control and hosting.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Projects</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://via.placeholder.com/400x250"
+                            class="card-img-top"
+                            alt="Project">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Portfolio Website</h5>
+                            <p class="card-text">
+                                Personal portfolio website created using
+                                HTML, CSS and Bootstrap.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://via.placeholder.com/400x250"
+                            class="card-img-top"
+                            alt="Project">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Project 2</h5>
+                            <p class="card-text">
+                                Placeholder project description.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://via.placeholder.com/400x250"
+                            class="card-img-top"
+                            alt="Project">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Project 3</h5>
+                            <p class="card-text">
+                                Placeholder project description.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+
+            <h2 class="text-center mb-5">Contact Me</h2>
+
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+
+                    <form>
+                        <div class="mb-3">
+                            <input type="text"
+                                class="form-control"
+                                placeholder="Your Name">
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email"
+                                class="form-control"
+                                placeholder="Your Email">
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea class="form-control"
+                                rows="5"
+                                placeholder="Your Message"></textarea>
+                        </div>
+
+                        <button class="btn btn-primary w-100">
+                            Send Message
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3">
+        <p class="mb-0">
+            © 2026 Dhanushree | Portfolio Website
+        </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
